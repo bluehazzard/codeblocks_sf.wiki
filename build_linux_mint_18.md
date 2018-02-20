@@ -29,9 +29,28 @@ We need additional libraries for many plugins:
 5) run `./bootstrap`
 8) create a debian package with `dpkg-buildpackage -us -uc`
 
+### Building codeblocks with make
+1) Open a terminal
+2) Go to your home directory by typing `cd ~` and hit enter
+3) Create a directory for codeblocks with `mkdir codeblocks` and go into this directory with `cd codeblocks`
+4) Download the latest source code with `svn checkout https://svn.code.sf.net/p/codeblocks/code/trunk codeblocks-code` and change the directory to it with `cd codeblocks-code`
+5) run `./bootstrap`
+6) run `./configure --with-contrib=all`
+8) create a debian package with `dpkg-buildpackage -us -uc`
+
 ### Installing the package
 
 ### Uninstalling codeblocks
+
+##Building wxWidgets
+1) create a folder with the name wxWidgets
+2) download the wx30 release code with `wget https://github.com/wxWidgets/wxWidgets/releases/download/v3.0.3/wxWidgets-3.0.3.tar.bz2`
+3) extract it with `tar -x -f wxWidgets-3.0.3.tar.bz2`
+4) Go into the extracted direcotry: `cd wxWidgets-3.0.3`
+5) Configure wxWidgets `./configure --enable-unicode --enable-monolithic --enable-debug --enable-shared`
+6) build it with `make`
+7) Install it with `make install`
+
 
 
 ## Building codeblocks with codeblocks for development and custom plugins
