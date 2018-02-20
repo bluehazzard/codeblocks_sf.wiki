@@ -44,11 +44,13 @@ We need additional libraries for many plugins:
 9) run `sudo make install`
 19) run `sudo ldconfig`
 
+You can run codeblocks now by running `codeblocks`in a command line window
+
 ### Uninstall codeblocks after installing it with make
 1) in the folder you run `sudo make install`you run now `sudo make uninstall`
 
 
-##Building wxWidgets
+## Building wxWidgets
 1) create a folder with the name wxWidgets
 2) download the wx30 release code with `wget https://github.com/wxWidgets/wxWidgets/releases/download/v3.0.3/wxWidgets-3.0.3.tar.bz2`
 3) extract it with `tar -x -f wxWidgets-3.0.3.tar.bz2`
