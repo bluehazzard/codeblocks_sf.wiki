@@ -29,18 +29,24 @@ We need additional libraries for many plugins:
 5) run `./bootstrap`
 8) create a debian package with `dpkg-buildpackage -us -uc`
 
-### Building codeblocks with make
+### Installing the package
+
+### Uninstalling codeblocks
+
+### Building codeblocks with make and installing it
 1) Open a terminal
 2) Go to your home directory by typing `cd ~` and hit enter
 3) Create a directory for codeblocks with `mkdir codeblocks` and go into this directory with `cd codeblocks`
 4) Download the latest source code with `svn checkout https://svn.code.sf.net/p/codeblocks/code/trunk codeblocks-code` and change the directory to it with `cd codeblocks-code`
 5) run `./bootstrap`
 6) run `./configure --with-contrib=all`
-8) create a debian package with `dpkg-buildpackage -us -uc`
+8) run `make`
+9) run `sudo make install`
+19) run `sudo ldconfig`
 
-### Installing the package
+### Uninstall codeblocks after installing it with make
+1) in the folder you run `sudo make install`you run now `sudo make uninstall`
 
-### Uninstalling codeblocks
 
 ##Building wxWidgets
 1) create a folder with the name wxWidgets
