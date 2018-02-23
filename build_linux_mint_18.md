@@ -12,7 +12,7 @@ We will use only the command line because it is the most usefull and versatile t
 ### Build environment
 First we need a compiler and some other tools to build codeblocks.
 1) Open a terminal ([iiiek terminal](How_to_use_the_linux_terminal)) window by clicking on the terminal symbol (at the bottom the black symbol with ">_" init)
-2) type `sudo apt install gcc build-essential subversion libtool autotools-dev automake debhelper cdbs` . This will install compiler and build tools to compile codeblocks
+2) type `sudo apt install gcc build-essential subversion libtool autotools-dev automake debhelper cdbs` . This will install compiler and build tools to compile codeblocks and build a package to install it.
 3) Enter your admin password if asked and confirm any question with Y (or hit enter)
 
 Codeblocks uses wxWidgets as window framework, so first step is to install wxWidgets
@@ -25,7 +25,7 @@ Codeblocks uses wxWidgets as window framework, so first step is to install wxWid
 We need additional libraries for many plugins:
 1) Open a terminal
 2) type `sudo apt install libgtk2.0-dev libhunspell-dev  libgamin-dev libboost-dev libboost-system-dev libbz2-dev`
-
+3) Again enter your password and confirm everything with yes
 
 ### Building codeblocks with make and installing it
 1) Open a terminal
