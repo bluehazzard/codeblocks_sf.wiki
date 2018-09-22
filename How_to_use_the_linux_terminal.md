@@ -7,7 +7,7 @@ The same works for installing new programs: You want to install _build-essential
 The same for git: You need to checkout some branch but dont know the name? Type `git checkout te` hit TAB and git will complete the name or list all possible names.
 
 ## The output is to long, i want to search in a output
-If some output of a program is to long, or you want to search in this output you can use the `less` command. Simply append `|less' to your command:
-`commandWithLongOutput | less'
+If some output of a program is to long, or you want to search in this output you can use the `less` command. Simply append `|less` to your command:
+`commandWithLongOutput | less`
 This will output a full page and you can navigate trought that page with the arrow keys or the page up/down keys. To search for a text in less type `?searchPattern`. This will search only backwards sou you have to scroll to the end of the output to make a search on the whole document.  
 To quit less hit the `q`-key.
