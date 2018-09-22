@@ -1,3 +1,24 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+<!-- **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)* -->
+
+- [Installing Codeblocks from source on linux mint 18](#installing-codeblocks-from-source-on-linux-mint-18)
+  - [Build codeblocks to a deb-package](#build-codeblocks-to-a-deb-package)
+    - [Build environment](#build-environment)
+    - [Installing wxWidgets](#installing-wxwidgets)
+    - [Install other needed libraries](#install-other-needed-libraries)
+    - [Building codeblocks with make and installing it](#building-codeblocks-with-make-and-installing-it)
+    - [Uninstall codeblocks after installing it with make](#uninstall-codeblocks-after-installing-it-with-make)
+    - [Building codeblocks to package](#building-codeblocks-to-package)
+    - [Installing the package](#installing-the-package)
+    - [Uninstalling codeblocks](#uninstalling-codeblocks)
+  - [Building wxWidgets 3.0](#building-wxwidgets-30)
+  - [Building wxWidgets 2.8](#building-wxwidgets-28)
+  - [Building codeblocks with wxWidgets 2.8 installed in custom folder](#building-codeblocks-with-wxwidgets-28-installed-in-custom-folder)
+  - [Building codeblocks with codeblocks for development and custom plugins](#building-codeblocks-with-codeblocks-for-development-and-custom-plugins)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Installing Codeblocks from source on linux mint 18
 _______
 WORK IN PROGRESS
