@@ -63,7 +63,7 @@ You can run codeblocks now by running `codeblocks`in a command line window
 4) Go into the extracted directory: `cd wxWidgets-3.0.3`
 5) Configure wxWidgets `./configure --enable-unicode --enable-monolithic --enable-debug --enable-shared`
 6) build it with `make`
-7) Install it with `make install`
+7) Install it with `sudo make install`
 
 ## Building wxWidgets 2.8 
 1) create a folder with the name wxWidgets
@@ -115,7 +115,7 @@ to use this patch, search for the `configure.in` and `configure` file int the wx
   * Search for the Line `CXXFLAGS = -DWX_PRECOMP -pthread -Wall -Wundef -Wno-ctor-dtor-privacy -g -O0` and replace it with `CXXFLAGS = -DWX_PRECOMP -pthread -Wall -Wundef -Wno-ctor-dtor-privacy -g -O0 -Wno-narrowing`
   * close
 8) build it with `make`
-9) Install it with `make install`
+9) Install it with `sudo make install`
 
 
 
