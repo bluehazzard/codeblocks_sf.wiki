@@ -56,16 +56,70 @@ You can run codeblocks now by running `codeblocks`in a command line window
 
 ### Uninstalling codeblocks
 
-## Building wxWidgets
+## Building wxWidgets 3.0
 1) create a folder with the name wxWidgets
 2) download the wx30 release code with `wget https://github.com/wxWidgets/wxWidgets/releases/download/v3.0.3/wxWidgets-3.0.3.tar.bz2`
 3) extract it with `tar -x -f wxWidgets-3.0.3.tar.bz2`
-4) Go into the extracted direcotry: `cd wxWidgets-3.0.3`
+4) Go into the extracted directory: `cd wxWidgets-3.0.3`
 5) Configure wxWidgets `./configure --enable-unicode --enable-monolithic --enable-debug --enable-shared`
 6) build it with `make`
 7) Install it with `make install`
 
+## Building wxWidgets 2.8 
+1) create a folder with the name wxWidgets
+2) download the wx30 release code with `wget https://github.com/wxWidgets/wxWidgets/releases/download/v2.8.12/wxGTK-2.8.12.tar.gz`
+3) extract it with `tar -x -f wxGTK-2.8.12.tar.gz`
+4) Go into the extracted directory: `cd wxWidgets-2.8.12`
+5) Because of the last scintilla update you have to patch some files configure (see http://forums.codeblocks.org/index.php?topic=22658.0 thx Commaster):
 
+~~~~~
+diff --git a/configure b/configure
+index f2ba453158..86ede0018a 100755
+--- a/configure
++++ b/configure
+@@ -24947,9 +24947,9 @@ SEARCH_INCLUDE="\
+                               \
+     /usr/dt/include           \
+     /usr/openwin/include      \
+-                              \
++    /usr/include              \
+     /usr/include/Xm           \
+-                              \
++    /usr/include/x86_64-linux-gnu \
+     /usr/X11R6/include        \
+     /usr/X11R6.4/include      \
+                               \
+diff --git a/configure.in b/configure.in
+index b73abca3c5..4c9492e7ed 100644
+--- a/configure.in
++++ b/configure.in
+@@ -2652,9 +2652,9 @@ SEARCH_INCLUDE="\
+                               \
+     /usr/dt/include           \
+     /usr/openwin/include      \
+-                              \
++    /usr/include              \
+     /usr/include/Xm           \
+-                              \
++    /usr/include/x86_64-linux-gnu \
+     /usr/X11R6/include        \
+     /usr/X11R6.4/include      \
+                               \
+~~~~~
+
+to use this patch, search for the `configure.in` and `configure` file int the wxWidgets folder, search for `SEARCH_INCLUDE` and add the lines that have a single `+` in front (for ex. add the line `/usr/include/x86_64-linux-gnu \` in the list defined by `SEARCH_INCLUDE` . Or simply google how to apply a patch file...
+
+6) Configure wxWidgets `./configure --enable-unicode --enable-monolithic --enable-debug --enable-shared --enable-display`
+7) Patch the Makefile: If you are using a newer gcc you will also have to patch the Makefile:
+  * Open the `Makefile`file found in the wxWidgets folder.
+  * Search for the Line `CXXFLAGS = -DWX_PRECOMP -pthread -Wall -Wundef -Wno-ctor-dtor-privacy -g -O0` and replace it with `CXXFLAGS = -DWX_PRECOMP -pthread -Wall -Wundef -Wno-ctor-dtor-privacy -g -O0 -Wno-narrowing`
+  * close
+8) build it with `make`
+9) Install it with `make install`
+
+
+
+with installing wx2.8 you probably will fuck up your wx3 installation...
 
 ## Building codeblocks with codeblocks for development and custom plugins
 
