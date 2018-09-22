@@ -1,5 +1,5 @@
 # How to use the linux terminal
-If you are someone how thinks the linux terminal (or bash) is something only advanced user use, or it is a anachronism from a time long ago, I tell you something: You are 100 times faster with a command line interface then with mouse and clicky buttons. You just need to know some tricks:
+If you are someone who thinks the linux terminal (or bash) is something only advanced user use, or it is a anachronism from a time long ago, I tell you something: You are 100 times faster with a command line interface then with mouse and clicky buttons. You just need to know some tricks:
 
 ## Use TAB completion:
 Nearly any command line tool on linux supports tab completion. For example you want change the directory from `/home/username/dir1` to `/home/username/dirWithExtremeLongName` you type `cd /home/username/dirW` and hit the TAB key. The command line will be automatically completed. If not hit TAB two times and it will give you a list for all directories that match with your input.  
