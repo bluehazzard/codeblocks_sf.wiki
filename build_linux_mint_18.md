@@ -33,7 +33,7 @@ We need additional libraries for many plugins:
 3) Create a directory for codeblocks with `mkdir codeblocks` and go into this directory with `cd codeblocks`
 4) Download the latest source code with `svn checkout https://svn.code.sf.net/p/codeblocks/code/trunk codeblocks-code` and change the directory to it with `cd codeblocks-code`
 5) run `./bootstrap`
-6) run `./configure --with-contrib=all`
+6) run `./configure --with-contrib-plugins=all`
 8) run `make`
 9) run `sudo make install`
 19) run `sudo ldconfig`
