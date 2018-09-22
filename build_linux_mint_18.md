@@ -34,9 +34,9 @@ We need additional libraries for many plugins:
 4) Download the latest source code with `svn checkout https://svn.code.sf.net/p/codeblocks/code/trunk codeblocks-code` and change the directory to it with `cd codeblocks-code`
 5) run `./bootstrap`
 6) run `./configure --with-contrib-plugins=all`
-8) run `make`
-9) run `sudo make install`
-19) run `sudo ldconfig`
+7) run `make`
+8) run `sudo make install`
+9) run `sudo ldconfig`
 
 You can run codeblocks now by running `codeblocks`in a command line window
 
@@ -50,7 +50,7 @@ You can run codeblocks now by running `codeblocks`in a command line window
 3) Create a directory for codeblocks with `mkdir codeblocks` and go into this directory with `cd codeblocks`
 4) Download the latest source code with `svn checkout https://svn.code.sf.net/p/codeblocks/code/trunk codeblocks-code` and change the directory to it with `cd codeblocks-code`
 5) run `./bootstrap`
-8) create a debian package with `dpkg-buildpackage -us -uc`
+6) create a debian package with `dpkg-buildpackage -us -uc`
 
 ### Installing the package
 
@@ -65,7 +65,8 @@ You can run codeblocks now by running `codeblocks`in a command line window
 6) build it with `make`
 7) Install it with `sudo make install`
 
-## Building wxWidgets 2.8 
+## Building wxWidgets 2.8
+This will build and install wxWidgets 2.8 so you can use it beside the wx30 installation of your system.
 1) create a folder with the name wxWidgets
 2) download the wx30 release code with `wget https://github.com/wxWidgets/wxWidgets/releases/download/v2.8.12/wxGTK-2.8.12.tar.gz`
 3) extract it with `tar -x -f wxGTK-2.8.12.tar.gz`
@@ -109,18 +110,32 @@ index b73abca3c5..4c9492e7ed 100644
 
 to use this patch, search for the `configure.in` and `configure` file int the wxWidgets folder, search for `SEARCH_INCLUDE` and add the lines that have a single `+` in front (for ex. add the line `/usr/include/x86_64-linux-gnu \` in the list defined by `SEARCH_INCLUDE` . Or simply google how to apply a patch file...
 
-6) Configure wxWidgets `./configure --enable-unicode --enable-monolithic --enable-debug --enable-shared --enable-display`
+6) Configure wxWidgets `./configure --enable-unicode --enable-monolithic --enable-debug --enable-shared --enable-display --prefix=/home/USERNAME/wxWidgets/install`
+
+Replace `USERNAME` with your username
+
 7) Patch the Makefile: If you are using a newer gcc you will also have to patch the Makefile:
   * Open the `Makefile`file found in the wxWidgets folder.
   * Search for the Line `CXXFLAGS = -DWX_PRECOMP -pthread -Wall -Wundef -Wno-ctor-dtor-privacy -g -O0` and replace it with `CXXFLAGS = -DWX_PRECOMP -pthread -Wall -Wundef -Wno-ctor-dtor-privacy -g -O0 -Wno-narrowing`
   * close
 8) build it with `make`
-9) Install it with `sudo make install`
+9) Install it with `make install`. You should not have to use sudo, because you will install the library in your home directory
 
+If you do not use the `prefix`option in the configure part and install wx2.8 in the system directory you probably will fuck up your wx3 installation...
 
+## Building codeblocks with wxWidgets 2.8 installed in custom folder 
+1) Open a terminal
+2) Go to your home directory by typing `cd ~` and hit enter
+3) Create a directory for codeblocks with `mkdir codeblocks` and go into this directory with `cd codeblocks`
+4) Download the latest source code with `svn checkout https://svn.code.sf.net/p/codeblocks/code/trunk codeblocks-code` and change the directory to it with `cd codeblocks-code`
+5) run `./bootstrap`
+6) run `./configure --with-contrib-plugins=all --with-wx-config=/home/USERNAME/wxWidgets/install`
+`/home/USERNAME/wxWidgets/install`is the path where you have installed wxWidgets
+7) run `make`
+8) run `sudo make install`
+9) run `sudo ldconfig`
 
-with installing wx2.8 you probably will fuck up your wx3 installation...
-
+You can run codeblocks now by running `codeblocks`in a command line window
 ## Building codeblocks with codeblocks for development and custom plugins
 
 
