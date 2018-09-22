@@ -7,6 +7,7 @@ _______
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 <!-- **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)* -->
+  - [Setup build system](#setup-build-system)
   - [Build codeblocks with system default wxWidgets](#build-codeblocks-with-system-default-wxwidgets)
     - [Build environment](#build-environment)
     - [Installing wxWidgets](#installing-wxwidgets)
@@ -27,13 +28,13 @@ This guide describes a step by step list to install codeblocks from source on a 
 
 We will use only the command line because it is the most usefull and versatile tool, plus it is easy to use. If you never worked with the command line tool, please read [this](How_to_use_the_linux_terminal). It will make your work a lot easier.
 
-## Build codeblocks with system default wxWidgets
-### Build environment
+## Setup build system
 First we need a compiler and some other tools to build codeblocks.
 1) Open a terminal ([iiiek terminal](How_to_use_the_linux_terminal)) window by clicking on the terminal symbol (at the bottom the black symbol with ">_" in it)
 2) type `sudo apt install gcc build-essential subversion libtool autotools-dev automake debhelper cdbs` . This will install compiler and build tools to compile codeblocks and build a package to install it.
 3) Enter your admin password if asked and confirm any question with Y (or hit enter)
 
+## Build codeblocks with system default wxWidgets
 Codeblocks uses wxWidgets as window framework, so first step is to install wxWidgets
 ### Installing wxWidgets
 1) Open a terminal
@@ -143,6 +144,8 @@ Replace `USERNAME` with your username
 If you do not use the `prefix`option in the configure part and install wx2.8 in the system directory you probably will fuck up your wx3 installation...
 
 ## Building codeblocks with wxWidgets 2.8 installed in custom folder 
+make sure you have installed all needed libraries from [Install other needed libraries](#install-other-needed-libraries). Also make sure you have build and installed wxWidgets 2.8 [Building wxWidgets 2.8](#building-wxwidgets-28)
+
 1) Open a terminal
 2) Go to your home directory by typing `cd ~` and hit enter
 3) Create a directory for codeblocks with `mkdir codeblocks` and go into this directory with `cd codeblocks`
