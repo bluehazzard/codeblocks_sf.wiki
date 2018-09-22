@@ -1,9 +1,13 @@
+
+
+# Installing Codeblocks from source on linux mint 18
+_______
+WORK IN PROGRESS
+_______
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 <!-- **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)* -->
-
-- [Installing Codeblocks from source on linux mint 18](#installing-codeblocks-from-source-on-linux-mint-18)
-  - [Build codeblocks to a deb-package](#build-codeblocks-to-a-deb-package)
+  - [Build codeblocks with system default wxWidgets](#build-codeblocks-with-system-default-wxwidgets)
     - [Build environment](#build-environment)
     - [Installing wxWidgets](#installing-wxwidgets)
     - [Install other needed libraries](#install-other-needed-libraries)
@@ -19,17 +23,11 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# Installing Codeblocks from source on linux mint 18
-_______
-WORK IN PROGRESS
-_______
+This guide describes a step by step list to install codeblocks from source on a fresh linux mint 18.3 installation.  
 
+We will use only the command line because it is the most usefull and versatile tool, plus it is easy to use. If you never worked with the command line tool, please read [this](How_to_use_the_linux_terminal). It will make your work a lot easier.
 
-This guide describes a step by step guide to install codeblocks from source on a fresh linux mint 18.3 installation.  
-
-We will use only the command line because it is the most usefull and versatile tool. And it is easy to use. If you never worked with the command line tool, please read [this](How_to_use_the_linux_terminal). It will make your work a lot easier.
-
-## Build codeblocks to a deb-package
+## Build codeblocks with system default wxWidgets
 ### Build environment
 First we need a compiler and some other tools to build codeblocks.
 1) Open a terminal ([iiiek terminal](How_to_use_the_linux_terminal)) window by clicking on the terminal symbol (at the bottom the black symbol with ">_" in it)
