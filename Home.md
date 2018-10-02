@@ -7,6 +7,7 @@ If you need help the [forum](http://forums.codeblocks.org/) is the right place t
 * [[Building Codeblocks|building_index]]: How to build codeblocks on different systems
 * [[Developing with Codeblocks|user_guide_index]]: User guide how to use codeblocks
 * [[Developing Codeblocks|dev_guide_index]]: Usefull write-ups how codeblocks works internally
+* [[Using protocol buffers|protobuff_index]]: How to use google protocol buffers in codeblocks with auto code generation
 
 
 
