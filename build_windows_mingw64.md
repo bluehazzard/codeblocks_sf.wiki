@@ -61,11 +61,19 @@ First we have to add our new compiler to codeblocks
   * In the list on the left select `wx31_64` -> enter the path to the wxWidgets installation (`g:\wxWidgets` in our case)
   * Close the dialog
 * Now we have to change the compiler of the workspace, because codeblocks expects the default `GNU GCC Compiler` but we use the `GNU GCC Compiler mingw648`
-* Open the Project option manipulator plugin: Plugins->Project Options manupulator
+* Open the Project option manipulator plugin: `Plugins->Project Options manipulator`
   * Scan within: workspace
   * Replace compiler
   * Option/Var -> hit the <kbd>...</kbd> button and select `GNU GCC Compiler`
   * Replace with -> hit the <kbd>...</kbd> button and select `GNU GCC Compiler mingw648`
   * Ok
+  * Save the projects
+* Because we use the debug build of wxWidgets we have to change the configuration of Codeblocks again with the ` Plugins->Project Options manipulator` plugin:
+  * Scan within: workspace
+  * Change option
+  * Option/Var -> `WX_SUFFIX`
+  * Scope: Custom Var -> `ud`
+  * Ok
+  * Save the projects
 * Now start compiling with `Build->Build workspace`
 
