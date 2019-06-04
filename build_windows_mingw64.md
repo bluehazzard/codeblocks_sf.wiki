@@ -37,10 +37,11 @@ press <kbd>enter</kbd>. You can check if everything worked by typing `echo %PATH
 `git submodule update --init`
 * copy the file `include/wx/msw/setup0.h` to `include/wx/msw/setup.h`
 * You should be in the msw build folder of wxWidgets.
-* Now you can build wxWidgets by typing:
-`mingw32-make.exe -fmakefile.gcc  BUILD=debug MONOLTIHIC=1 SHARED=1` and pressing <kbd>enter</kbd>. This can take quite some time to finish. Go drink a coffee :). If you have a multicore machine you can add `-jn` where n is the number of your cores to speed up the process. So if you have 4 cpu cores the command line should be:
+* we build wxWidgets in two steps by typing:
+1) `mingw32-make.exe -fmakefile.gcc  BUILD=debug MONOLTIHIC=1 SHARED=1 setup_h` and pressing <kbd>enter</kbd>
+and then
+2) `mingw32-make.exe -fmakefile.gcc  BUILD=debug MONOLTIHIC=1 SHARED=1` and again <kbd>enter</kbd>. This can take quite some time to finish. Go drink a coffee :). If you have a multicore machine you can add `-jn` where n is the number of your cores to speed up the process. So if you have 4 cpu cores the command line should be:
 `mingw32-make.exe -j4 -fmakefile.gcc  BUILD=debug MONOLTIHIC=1 SHARED=1`
-**NOTE:** If you get some error about wx/setup.h not found if you use -j option: There is a bug in the makefile. You have to start the compilation without the -j option. After some time you can stop the compilation with <kbd>ctrl</kbd>+<kbd>C</kbd> and resume it with the -j command..
 **NOTE:** this will build the debug version of wxWidgets. It takes some more space, but allows to give good feedback to the forum.
 
 ## Setup Codeblocks
