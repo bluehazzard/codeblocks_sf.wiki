@@ -88,7 +88,7 @@ You can run codeblocks now by running `codeblocks`in a command line window
 ## Building wxWidgets 2.8
 This will build and install wxWidgets 2.8 so you can use it beside the wx30 installation of your system.
 1) create a folder with the name wxWidgets
-2) download the wx30 release code with `wget https://github.com/wxWidgets/wxWidgets/releases/download/v2.8.12/wxGTK-2.8.12.tar.gz`
+2) download the wx28 release code with `wget https://github.com/wxWidgets/wxWidgets/releases/download/v2.8.12/wxGTK-2.8.12.tar.gz`
 3) extract it with `tar -x -f wxGTK-2.8.12.tar.gz`
 4) Go into the extracted directory: `cd wxWidgets-2.8.12`
 5) Because of the last scintilla update you have to patch some files configure (see http://forums.codeblocks.org/index.php?topic=22658.0 thx Commaster):
