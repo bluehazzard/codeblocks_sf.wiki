@@ -9,7 +9,7 @@ If you need help the [forum](http://forums.codeblocks.org/) is the right place t
 * [[Developing Codeblocks|dev_guide_index]]: Usefull write-ups how codeblocks works internally
 * [[Using protocol buffers|protobuff_index]]: How to use google protocol buffers in codeblocks with auto code generation
 * [[OpenCV Codeblocks and MSYS]]: How to set up opencv in codeblocks and msys2
-
+* [[Using STM32CubeIDE project in Codeblocks]]:How to create a project form a STM32CubeIDE  project
 
 
 
