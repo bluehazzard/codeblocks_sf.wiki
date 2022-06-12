@@ -4,26 +4,6 @@
 _______
 WORK IN PROGRESS
 _______
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-<!-- **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)* -->
-  - [Setup build system](#setup-build-system)
-  - [Build codeblocks with system default wxWidgets](#build-codeblocks-with-system-default-wxwidgets)
-    - [Build environment](#build-environment)
-    - [Installing wxWidgets](#installing-wxwidgets)
-    - [Install other needed libraries](#install-other-needed-libraries)
-    - [Building codeblocks with make and installing it](#building-codeblocks-with-make-and-installing-it)
-    - [Uninstall codeblocks after installing it with make](#uninstall-codeblocks-after-installing-it-with-make)
-    - [Building codeblocks to package](#building-codeblocks-to-package)
-    - [Installing the package](#installing-the-package)
-    - [Uninstalling codeblocks](#uninstalling-codeblocks)
-  - [Building wxWidgets 3.0](#building-wxwidgets-30)
-  - [Building wxWidgets 2.8](#building-wxwidgets-28)
-  - [Building codeblocks with wxWidgets 2.8 installed in custom folder](#building-codeblocks-with-wxwidgets-28-installed-in-custom-folder)
-  - [Building codeblocks with codeblocks for development and custom plugins](#building-codeblocks-with-codeblocks-for-development-and-custom-plugins)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 This guide describes a step by step list to install codeblocks from source on a fresh ubuntu 22.04 installation.  
 
 We will use only the command line because it is the most usefull and versatile tool, plus it is easy to use. If you never worked with the command line tool, please read [this](How_to_use_the_linux_terminal). It will make your work a lot easier.
